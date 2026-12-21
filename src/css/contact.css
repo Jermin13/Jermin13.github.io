@@ -1,0 +1,47 @@
+.page-contact { background: var(--dark); }
+.contact { position: relative; overflow: hidden; padding: clamp(50px, 8vw, 100px) 0 40px; min-height: calc(100svh - 84px); }
+.contact__art { position: absolute; left: -12%; bottom: -24%; width: min(820px, 90vw); aspect-ratio: 1; opacity: .55; pointer-events: auto; }
+.contact__grid { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 7vw, 100px); align-items: start; }
+.contact__info .lead { margin-top: 22px; }
+.contact__methods { margin-top: 40px; display: grid; gap: 4px; }
+.contact__methods li { display: grid; grid-template-columns: 110px 1fr; gap: 12px; padding: 16px 0; border-bottom: 1px solid #2c2a26; }
+.contact__methods span { font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #6f6a61; padding-top: 3px; }
+.contact__methods a { font-weight: 700; color: #fff; transition: color .3s; }
+.contact__methods a:hover { color: var(--orange-2); }
+.contact__methods p { color: #c9c3b8; }
+.contact__response { display: inline-flex; gap: 10px; align-items: center; margin-top: 28px; font-size: .85rem; color: #a19c92; }
+.pulse { width: 8px; height: 8px; border-radius: 50%; background: #1fb36b; animation: pulse 2.2s infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(31,179,107,.5); } 70%, 100% { box-shadow: 0 0 0 10px rgba(31,179,107,0); } }
+
+.cform { position: relative; padding: clamp(28px, 4vw, 44px); border-radius: 30px; background: rgba(28,27,25,.72); border: 1px solid #2f2d29; backdrop-filter: blur(16px); box-shadow: 0 50px 100px -60px rgba(255,79,18,.45); }
+.cform__fields { display: grid; gap: 18px; }
+.field { position: relative; }
+.field input, .field textarea, .field select { width: 100%; font: inherit; color: #fff; background: #151413; border: 1px solid #34322d; border-radius: 16px; padding: 26px 18px 10px; outline: none; transition: border-color .3s, box-shadow .3s, background .3s; resize: vertical; }
+.field select { appearance: none; cursor: pointer; background-image: linear-gradient(45deg, transparent 50%, #a19c92 50%), linear-gradient(135deg, #a19c92 50%, transparent 50%); background-position: calc(100% - 22px) 55%, calc(100% - 16px) 55%; background-size: 6px 6px; background-repeat: no-repeat; }
+.field select option { background: #151413; color: #fff; }
+.field label { position: absolute; left: 19px; top: 18px; color: #8f8a80; font-size: .95rem; pointer-events: none; transform-origin: 0 0; transition: transform .3s var(--ease), color .3s; }
+.field input:focus + label, .field input:not(:placeholder-shown) + label,
+.field textarea:focus + label, .field textarea:not(:placeholder-shown) + label,
+.field label.is-static { transform: translateY(-10px) scale(.74); color: var(--orange-2); }
+.field input:focus, .field textarea:focus, .field select:focus { border-color: var(--orange); box-shadow: 0 0 0 4px rgba(255,79,18,.15); background: #191817; }
+.field.has-error input, .field.has-error textarea, .field.has-error select { border-color: #ff6b6b; }
+.field__error { min-height: 0; font-size: .78rem; color: #ff8d8d; margin-top: 6px; }
+.field__error:empty { display: none; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.cform__alert { padding: 12px 14px; border-radius: 12px; background: rgba(255,107,107,.12); color: #ffb0b0; font-size: .88rem; }
+.cform__submit { justify-content: center; width: 100%; margin-top: 4px; }
+.cform__submit[disabled] { opacity: .6; cursor: progress; }
+.cform__submit.is-loading svg { animation: fly 1s var(--ease) infinite; }
+@keyframes fly { 50% { transform: translate(4px, -4px); opacity: .4; } }
+.cform__success { text-align: center; display: grid; gap: 14px; justify-items: center; padding: 30px 0; color: #d8d2c7; }
+.cform__check { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; font-size: 1.8rem; background: var(--orange); color: #fff; animation: pop .7s var(--ease); }
+@keyframes pop { from { transform: scale(0); } }
+.cform__success .h3 { color: #fff; }
+
+@media (max-width: 900px) {
+  .contact__grid { grid-template-columns: 1fr; }
+  .contact__methods li { grid-template-columns: 1fr; gap: 2px; }
+}
+
+/* Refinamiento: formulario más ligero */
+.cform { background: rgba(24,23,21,.6); border-color: #2a2825; box-shadow: none; }

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto | Jermin Vasquez, desarrollo de software en Quito</title>
+  <meta name="description" content="Escribe a Jermin Vasquez para proyectos de desarrollo full stack, bases de datos, BI, visión artificial o consultoría técnica. Quito, Ecuador." />
+  <link rel="canonical" href="%VITE_SITE_URL%/contact/" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#121212" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://api.emailjs.com" crossorigin />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_EC" />
+  <meta property="og:site_name" content="Jermin Vasquez" />
+  <meta property="og:title" content="Hablemos | Jermin Vasquez" />
+  <meta property="og:description" content="Cuéntame tu idea y trabajemos juntos para hacerla realidad." />
+  <meta property="og:url" content="%VITE_SITE_URL%/contact/" />
+  <meta property="og:image" content="%VITE_SITE_URL%/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Inicio","item":"%VITE_SITE_URL%/"},
+      {"@type":"ListItem","position":2,"name":"Contacto","item":"%VITE_SITE_URL%/contact/"}]},
+    {"@type":"ContactPage","url":"%VITE_SITE_URL%/contact/","mainEntity":{"@id":"%VITE_SITE_URL%/#jermin"}}
+  ]}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C00Q0HHHB9"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-C00Q0HHHB9');</script>
+  <script type="module" src="/src/js/pages/contact.js"></script>
+</head>
+<body class="page-contact is-dark-page">
+  <!-- @header -->
+  <main id="contenido" class="contact is-dark-area" data-header-dark>
+    <div class="contact__art" data-contact-art></div>
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <p class="eyebrow" data-reveal>Contacto</p>
+        <h1 class="display"><span class="split-line"><span>Hablemos<span class="dot">.</span></span></span></h1>
+        <p class="lead" data-reveal style="--d:.15s">¿Tienes un proyecto en mente? Estoy disponible para proyectos freelance y oportunidades de colaboración. Cuéntame tu idea y trabajemos juntos para hacerla realidad.</p>
+        <ul class="contact__methods" data-reveal style="--d:.25s">
+          <li><span>Correo</span><a href="mailto:jerminvasquez13@gmail.com">jerminvasquez13@gmail.com</a></li>
+          <li><span>Teléfono</span><a href="tel:+593997349143">+593 997 349 143</a></li>
+          <li><span>Ubicación</span><p>Quito, Ecuador</p></li>
+        </ul>
+      </div>
+
+      <form class="cform" data-form novalidate data-reveal="right">
+        <div class="cform__success" data-success hidden>
+          <span class="cform__check" aria-hidden="true">✓</span>
+          <h2 class="h3">Mensaje enviado</h2>
+          <p>Gracias por escribir. Te responderé pronto a tu correo.</p>
+          <a class="btn btn--light" href="/projects/">Mientras tanto, explora mis proyectos <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="cform__fields" data-fields>
+          <div class="field">
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" placeholder=" " />
+            <label for="name">Nombre</label>
+            <p class="field__error" data-error-for="name"></p>
+          </div>
+          <div class="field">
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder=" " />
+            <label for="email">Correo electrónico</label>
+            <p class="field__error" data-error-for="email"></p>
+          </div>
+          <div class="field field--select">
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Selecciona un servicio</option>
+              <option>Desarrollo Full Stack</option>
+              <option>Bases de Datos</option>
+              <option>Ciberseguridad</option>
+              <option>IoT y Visión Artificial</option>
+              <option>Sistemas de Información y BI</option>
+              <option>Consultoría Técnica</option>
+              <option>Otro</option>
+            </select>
+            <label for="service" class="is-static">Servicio</label>
+            <p class="field__error" data-error-for="service"></p>
+          </div>
+          <div class="field">
+            <textarea id="message" name="message" rows="5" required minlength="10" maxlength="2000" placeholder=" "></textarea>
+            <label for="message">Cuéntame sobre tu proyecto</label>
+            <p class="field__error" data-error-for="message"></p>
+          </div>
+          <!-- Campo trampa contra bots: las personas no lo ven -->
+          <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <p class="cform__alert" data-alert role="alert" hidden></p>
+          <button class="btn btn--orange cform__submit" type="submit" data-submit>
+            <span data-submit-label>Enviar mensaje</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 12 20 4l-6 16-3-7z"/></svg>
+          </button>
+        </div>
+      </form>
+    </div>
+    <div class="container">
+      <a class="next-link next-link--dark" href="/projects/">
+        <span><span class="next-link__label">¿Aún decidiendo?</span><br /><span class="next-link__title">Explorar proyectos</span></span>
+        <span class="next-link__circle" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </main>
+  <!-- @footer -->
+</body>
+</html>

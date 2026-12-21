@@ -1,0 +1,34 @@
+/* Página de caso de proyecto */
+.crumbs { display: flex; gap: 10px; font-size: .9rem; color: var(--ink-2); margin-bottom: 22px; }
+.crumbs a { color: inherit; text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 3px; }
+.crumbs a:hover { color: var(--orange); }
+.case-hero { padding-bottom: clamp(30px, 4vw, 50px); }
+.case-hero__title { font-size: clamp(2.8rem, 7vw, 6.2rem); }
+.case-meta { display: flex; flex-wrap: wrap; gap: 18px 56px; margin-top: 34px; padding-top: 22px; border-top: 1px solid var(--line); }
+.case-meta dt { font-size: .82rem; color: var(--ink-2); margin-bottom: 4px; }
+.case-meta dd { margin: 0; font-weight: 600; }
+.case-figure { margin: 0; border-radius: 22px; overflow: hidden; background: #111; aspect-ratio: 16 / 9; }
+.case-figure--light { background: #fff; }
+.case-figure img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.case-body { padding-top: clamp(60px, 8vw, 110px); }
+.case-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 320px); gap: clamp(40px, 7vw, 110px); align-items: start; margin-bottom: clamp(60px, 8vw, 100px); }
+.case-text h2 { margin: 42px 0 12px; }
+.case-text h2:first-child { margin-top: 0; }
+.case-text p { font-size: clamp(1.02rem, 1.3vw, 1.14rem); line-height: 1.75; color: var(--ink-2); max-width: 62ch; }
+.case-text .link { color: var(--ink); font-weight: 600; }
+.case-aside { position: sticky; top: 110px; }
+.case-aside__title { font-size: .9rem; font-weight: 600; color: var(--ink-2); margin-bottom: 14px; }
+.case-stack { list-style: none; padding: 0; margin: 0; }
+.case-stack li { padding: 12px 0; border-top: 1px solid var(--line); font-weight: 600; }
+.case-stack li:last-child { border-bottom: 1px solid var(--line); }
+.deco--case { height: 220px; margin-top: 28px; }
+.pcard__title-link { color: inherit; text-decoration: none; }
+@media (max-width: 900px) {
+  .case-grid { grid-template-columns: 1fr; }
+  .case-aside { position: static; }
+  .deco--case { display: none; }
+}
+.case-figure { aspect-ratio: 21 / 9; }
+.case-figure--light img { padding: clamp(30px, 6vw, 80px); }
+.case-hero__title .split-line { padding-bottom: .12em; }
+

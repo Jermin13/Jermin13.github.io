@@ -1,0 +1,193 @@
+﻿<!doctype html>
+<!-- Generado por scripts/build-en.mjs a partir de /projects/index.html: no editar a mano -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Software projects | Jermin Vasquez</title>
+  <meta name="description" content="Projects by Jermin Vasquez: Syncro Cargo (reports 99.6% faster), computer vision with YOLOv11, an offline-first omnichannel platform, a health app and microservices." />
+  <link rel="canonical" href="%VITE_SITE_URL%/en/projects/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#f4f1ea" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="Jermin Vasquez" />
+  <meta property="og:title" content="Projects | Jermin Vasquez" />
+  <meta property="og:description" content="From air cargo tracking to medication management, every project starts with a concrete task." />
+  <meta property="og:url" content="%VITE_SITE_URL%/en/projects/" />
+  <meta property="og:image" content="%VITE_SITE_URL%/og-image-en.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Home","item":"%VITE_SITE_URL%/en/"},
+      {"@type":"ListItem","position":2,"name":"Projects","item":"%VITE_SITE_URL%/en/projects/"}]},
+    {"@type":"ItemList","name":"Projects by Jermin Vasquez","itemListElement":[
+      {"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"Syncro Cargo","applicationCategory":"BusinessApplication","operatingSystem":"Web","author":{"@id":"%VITE_SITE_URL%/#jermin"}}},
+      {"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"Smart Parking System","applicationCategory":"Computer vision","operatingSystem":"Python","author":{"@id":"%VITE_SITE_URL%/#jermin"}}},
+      {"@type":"ListItem","position":3,"item":{"@type":"SoftwareApplication","name":"BPJ Bazar","applicationCategory":"BusinessApplication","operatingSystem":"Android, Web","author":{"@id":"%VITE_SITE_URL%/#jermin"}}},
+      {"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"MediAgenda","applicationCategory":"HealthApplication","operatingSystem":"Android, iOS","author":{"@id":"%VITE_SITE_URL%/#jermin"}}},
+      {"@type":"ListItem","position":5,"item":{"@type":"SoftwareApplication","name":"La Hueca del Sabor","applicationCategory":"BusinessApplication","operatingSystem":"Web","author":{"@id":"%VITE_SITE_URL%/#jermin"}}}]}
+  ]}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C00Q0HHHB9"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-C00Q0HHHB9');</script>
+  <script type="module" src="/src/js/pages/projects.js"></script>
+</head>
+<body class="page-projects">
+  <!-- @header -->
+  <main id="contenido">
+    <section class="page-hero">
+      <div class="container page-hero__grid">
+        <div>
+          <p class="eyebrow" data-reveal>Real cases</p>
+          <h1 class="display"><span class="split-line"><span>Projects<span class="dot">.</span></span></span></h1>
+          <p class="lead" data-reveal style="--d:.2s">From air cargo tracking to medication management, every project starts with a concrete task.</p>
+          <div class="filters" role="group" aria-label="Filter projects" data-reveal style="--d:.3s">
+            <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All <span>5</span></button>
+            <button type="button" class="filter" data-filter="fullstack" aria-pressed="false">Full Stack <span>3</span></button>
+            <button type="button" class="filter" data-filter="data" aria-pressed="false">Data & AI <span>2</span></button>
+            <button type="button" class="filter" data-filter="mobile" aria-pressed="false">Mobile <span>2</span></button>
+          </div>
+        </div>
+        <div class="page-hero__art" data-projects-art></div>
+      </div>
+    </section>
+
+    <section class="section projects-grid-wrap">
+      <div class="container">
+        <div class="projects-grid" data-grid>
+
+          <article class="pcard pcard--wide" data-cats="fullstack data" data-reveal>
+            <div class="pcard__inner">
+              <div class="pcard__media pcard__media--light"><img src="/img/projects/swissport.webp" alt="Syncro Cargo, Swissport cargo data platform" loading="lazy" width="800" height="500" /></div>
+              <div class="pcard__body">
+                <p class="tag">React · Django · PostgreSQL</p>
+                <h2 class="h3"><a class="pcard__title-link" href="/projects/syncro-cargo/">Syncro Cargo</a></h2>
+                <p class="muted">Automating air cargo reports</p>
+                <p class="pcard__result"><strong>99.6%</strong> less time: from ~3 days to 45 seconds</p>
+                <button class="pcard__more" type="button" data-open>View details <span aria-hidden="true">↗</span></button>
+              </div>
+              <span class="pcard__shine" aria-hidden="true"></span>
+            </div>
+            <div class="pcard__detail" hidden>
+              <p><strong>Problem.</strong> Swissport EMSA’s cargo team built its reports by hand in spreadsheets: about three days of work per delivery.</p>
+              <p><strong>Solution.</strong> A full stack platform with React, Django and PostgreSQL. ETL processes with dimensional modeling (Kimball) migrated the data from Google Sheets; Celery and Redis refresh the indicators every 30 minutes.</p>
+              <p><strong>Result.</strong> PDF, Excel and PowerPoint reports in 45 seconds for 12 users: analysts, managers, audit and general management.</p>
+              <p class="muted">Proprietary code owned by Swissport EMSA.</p>
+              <p><a class="link" href="/projects/syncro-cargo/">Read the full case (Spanish) →</a></p>
+            </div>
+          </article>
+
+          <article class="pcard" data-cats="data" data-reveal>
+            <div class="pcard__inner">
+              <div class="pcard__media"><img src="/img/projects/smartparking.webp" alt="Smart Parking System detecting free spots" loading="lazy" width="800" height="500" /></div>
+              <div class="pcard__body">
+                <p class="tag">Python · YOLOv11 · OpenCV</p>
+                <h2 class="h3"><a class="pcard__title-link" href="/projects/smart-parking-system/">Smart Parking System</a></h2>
+                <p class="muted">Finding free parking spots with cameras</p>
+                <button class="pcard__more" type="button" data-open>View details <span aria-hidden="true">↗</span></button>
+              </div>
+              <span class="pcard__shine" aria-hidden="true"></span>
+            </div>
+            <div class="pcard__detail" hidden>
+              <p><strong>Problem.</strong> Finding a free parking spot means driving in circles, and per-spot physical sensors are expensive.</p>
+              <p><strong>Solution.</strong> Computer vision with YOLOv11 and OpenCV on the existing cameras to detect which spots are free.</p>
+              <p><strong>Result.</strong> A smart parking system with no physical sensors.</p>
+              <p><a class="link" href="https://github.com/Jermin13" target="_blank" rel="noopener">View on GitHub ↗</a></p>
+              <p><a class="link" href="/projects/smart-parking-system/">Read the full case (Spanish) →</a></p>
+            </div>
+          </article>
+
+          <article class="pcard" data-cats="fullstack mobile" data-reveal>
+            <div class="pcard__inner">
+              <div class="pcard__media"><img src="/img/projects/bpj.webp" alt="BPJ Bazar, omnichannel sales platform" loading="lazy" width="800" height="500" /></div>
+              <div class="pcard__body">
+                <p class="tag">React Native · Django</p>
+                <h2 class="h3"><a class="pcard__title-link" href="/projects/bpj-bazar/">BPJ Bazar</a></h2>
+                <p class="muted">Keeping sales running offline</p>
+                <button class="pcard__more" type="button" data-open>View details <span aria-hidden="true">↗</span></button>
+              </div>
+              <span class="pcard__shine" aria-hidden="true"></span>
+            </div>
+            <div class="pcard__detail" hidden>
+              <p><strong>Problem.</strong> A chain of stationery stores needed to sell, track inventory and invoice across several branches, even with unreliable internet.</p>
+              <p><strong>Solution.</strong> A web, mobile and API platform with React Native/Expo, Django REST Framework and PostgreSQL. It works offline with WatermelonDB and syncs on its own; it prints receipts over Bluetooth and Wi-Fi.</p>
+              <p><strong>Result.</strong> Real-time dashboards that centralize sales and inventory for every branch.</p>
+              <p><a class="link" href="/projects/bpj-bazar/">Read the full case (Spanish) →</a></p>
+            </div>
+          </article>
+
+          <article class="pcard" data-cats="mobile" data-reveal>
+            <div class="pcard__inner">
+              <div class="pcard__media"><img src="/img/projects/mediagenda.webp" alt="MediAgenda app screens" loading="lazy" width="800" height="500" /></div>
+              <div class="pcard__body">
+                <p class="tag">Mobile design · UI/UX</p>
+                <h2 class="h3"><a class="pcard__title-link" href="/projects/mediagenda/">MediAgenda</a></h2>
+                <p class="muted">Keeping track of medication</p>
+                <button class="pcard__more" type="button" data-open>View details <span aria-hidden="true">↗</span></button>
+              </div>
+              <span class="pcard__shine" aria-hidden="true"></span>
+            </div>
+            <div class="pcard__detail" hidden>
+              <p><strong>Problem.</strong> Older adults with diabetes, hypertension or asthma often forget doses and schedules.</p>
+              <p><strong>Solution.</strong> A mobile app prototype built around accessibility: large text, few steps and clear reminders.</p>
+              <p><strong>Result.</strong> A validated flow for logging and following medication for chronic conditions.</p>
+              <p><a class="link" href="/projects/mediagenda/">Read the full case (Spanish) →</a></p>
+            </div>
+          </article>
+
+          <article class="pcard" data-cats="fullstack" data-reveal>
+            <div class="pcard__inner">
+              <div class="pcard__media"><img src="/img/projects/lahuecadelsabor.jpg" alt="La Hueca del Sabor, restaurant system" loading="lazy" width="800" height="500" /></div>
+              <div class="pcard__body">
+                <p class="tag">Node.js · Docker · Redis</p>
+                <h2 class="h3"><a class="pcard__title-link" href="/projects/la-hueca-del-sabor/">La Hueca del Sabor</a></h2>
+                <p class="muted">Connecting orders and inventory</p>
+                <button class="pcard__more" type="button" data-open>View details <span aria-hidden="true">↗</span></button>
+              </div>
+              <span class="pcard__shine" aria-hidden="true"></span>
+            </div>
+            <div class="pcard__detail" hidden>
+              <p><strong>Problem.</strong> A restaurant handled orders, inventory and payments separately.</p>
+              <p><strong>Solution.</strong> My thesis project at ESPOCH: microservices with Node.js, Express, PostgreSQL and Redis, JWT authentication and deployment with Docker Compose.</p>
+              <p><strong>Result.</strong> Online orders, inventory, sales analytics and a chatbot on a scalable architecture.</p>
+              <p><a class="link" href="https://github.com/Jermin13" target="_blank" rel="noopener">View on GitHub ↗</a></p>
+              <p><a class="link" href="/projects/la-hueca-del-sabor/">Read the full case (Spanish) →</a></p>
+            </div>
+          </article>
+        </div>
+
+        <div class="cta-band" data-reveal>
+          <div>
+            <h2>Do you have a slow or manual process?</h2>
+            <p>Tell me your idea and let’s figure out the first step together.</p>
+          </div>
+          <div class="deco deco--cta" data-deco="gyro" aria-hidden="true"></div>
+            <div class="cta-band__actions">
+            <a class="btn btn--orange" href="/en/contact/">Tell me your idea <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="/en/about/">About me</a>
+          </div>
+        </div>
+        <a class="next-link" href="/en/about/">
+          <span><span class="next-link__label">Next</span><br /><span class="next-link__title">About me</span></span>
+          <span class="next-link__circle" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <dialog class="pdialog" data-dialog aria-labelledby="pdialog-title">
+      <div class="pdialog__media" data-dialog-media></div>
+      <div class="pdialog__body">
+        <p class="tag" data-dialog-tag></p>
+        <h2 class="h2" id="pdialog-title" data-dialog-title></h2>
+        <div class="pdialog__text" data-dialog-text></div>
+        <a class="btn btn--orange" href="/en/contact/">I want something like this <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <button class="pdialog__close" type="button" data-close aria-label="Close">×</button>
+    </dialog>
+  </main>
+  <!-- @footer -->
+</body>
+</html>
