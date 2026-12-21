@@ -33,6 +33,8 @@ export function mountHeroKnot(container, { getScroll = () => 0, pauseButton } = 
     pauseButton.addEventListener('click', () => {
       stage.setPaused(!stage.paused)
       pauseButton.setAttribute('aria-pressed', String(stage.paused))
+      // Icono: pausa mientras gira, reproducir cuando está detenido
+      pauseButton.querySelector('.art-control__icon path')?.setAttribute('d', stage.paused ? 'M8 5v14l11-7z' : 'M7 5h3v14H7zm7 0h3v14h-3z')
       pauseButton.querySelector('[data-label]').textContent = document.documentElement.lang === 'en' ? (stage.paused ? 'Resume animation' : 'Drag to rotate') : (stage.paused ? 'Reanudar animación' : 'Arrastra para girar')
     })
   }
