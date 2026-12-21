@@ -1,4 +1,4 @@
-import { WebGLRenderer, Scene, PerspectiveCamera, Clock, SRGBColorSpace, ACESFilmicToneMapping } from 'three'
+﻿import { WebGLRenderer, Scene, PerspectiveCamera, Clock, SRGBColorSpace, ACESFilmicToneMapping } from 'three'
 
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
@@ -90,13 +90,18 @@ export function enableDrag(el, target, { strength = 0.006 } = {}) {
   const state = { vx: 0, vy: 0, dragging: false, lx: 0, ly: 0 }
   el.style.touchAction = 'pan-y'
   el.addEventListener('pointerdown', (e) => {
+    // Los botones dentro del escenario (pausa) deben recibir su clic: no capturar ese toque
+    if (e.target.closest('button, a')) return
+    state.touch = e.pointerType === 'touch'
     state.dragging = true; state.lx = e.clientX; state.ly = e.clientY
     el.setPointerCapture(e.pointerId); el.style.cursor = 'grabbing'
   })
   el.addEventListener('pointermove', (e) => {
     if (!state.dragging) return
-    state.vy = (e.clientX - state.lx) * strength
-    state.vx = (e.clientY - state.ly) * strength
+    // En pantallas táctiles el dedo recorre menos distancia: giro más sensible
+    const k = state.touch ? strength * 2.5 : strength
+    state.vy = (e.clientX - state.lx) * k
+    state.vx = (e.clientY - state.ly) * k
     state.lx = e.clientX; state.ly = e.clientY
   })
   const end = () => { state.dragging = false; el.style.cursor = 'grab' }
