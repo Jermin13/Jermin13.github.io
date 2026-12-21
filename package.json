@@ -1,33 +1,20 @@
 {
-  "name": "jermin-portfolio",
+  "name": "jermin-portafolio-3d",
   "private": true,
-  "version": "0.0.1",
+  "version": "2.0.0",
   "type": "module",
+  "description": "Portafolio 3D de Jermin Vasquez — sitio multipágina estático con Vite y Three.js",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist",
-    "optimize": "node scripts/optimize-images.mjs"
+    "dev": "node scripts/build-en.mjs && vite --port 4173 --strictPort",
+    "build": "node scripts/build-en.mjs && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test": "npm run build && node scripts/check-build.mjs"
   },
   "dependencies": {
-    "@emailjs/browser": "^4.4.1",
-    "framer-motion": "^11.0.8",
-    "lucide-react": "^0.356.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "react-router-dom": "^6.22.3"
+    "@fontsource-variable/manrope": "^5.1.0",
+    "three": "^0.170.0"
   },
   "devDependencies": {
-    "@types/react": "^18.3.12",
-    "@types/react-dom": "^18.3.1",
-    "@vitejs/plugin-react": "^4.3.4",
-    "autoprefixer": "^10.4.18",
-    "gh-pages": "^6.3.0",
-    "postcss": "^8.4.35",
-    "sharp": "^0.33.5",
-    "tailwindcss": "^3.4.1",
     "vite": "^5.4.11"
   }
 }

@@ -1,34 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://jerminvasquez.netlify.app/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://jerminvasquez.netlify.app/</loc><lastmod>2026-12-21</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jerminvasquez.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jerminvasquez.netlify.app/en/"/>
   </url>
-  <url>
-    <loc>https://jerminvasquez.netlify.app/about</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  <url><loc>https://jerminvasquez.netlify.app/experience/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jerminvasquez.netlify.app/experience/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jerminvasquez.netlify.app/en/experience/"/>
   </url>
-  <url>
-    <loc>https://jerminvasquez.netlify.app/projects</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  <url><loc>https://jerminvasquez.netlify.app/projects/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jerminvasquez.netlify.app/projects/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jerminvasquez.netlify.app/en/projects/"/>
   </url>
-  <!-- Versión en inglés indexable (M7) -->
-  <url>
-    <loc>https://jerminvasquez.netlify.app/en/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+  <url><loc>https://jerminvasquez.netlify.app/about/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jerminvasquez.netlify.app/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jerminvasquez.netlify.app/en/about/"/>
   </url>
-  <url>
-    <loc>https://jerminvasquez.netlify.app/en/about</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+  <url><loc>https://jerminvasquez.netlify.app/contact/</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jerminvasquez.netlify.app/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jerminvasquez.netlify.app/en/contact/"/>
   </url>
-  <url>
-    <loc>https://jerminvasquez.netlify.app/en/projects</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+  <url><loc>https://jerminvasquez.netlify.app/en/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jerminvasquez.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jerminvasquez.netlify.app/en/"/>
   </url>
+  <url><loc>https://jerminvasquez.netlify.app/en/experience/</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jerminvasquez.netlify.app/experience/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jerminvasquez.netlify.app/en/experience/"/>
+  </url>
+  <url><loc>https://jerminvasquez.netlify.app/en/projects/</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jerminvasquez.netlify.app/projects/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jerminvasquez.netlify.app/en/projects/"/>
+  </url>
+  <url><loc>https://jerminvasquez.netlify.app/en/about/</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jerminvasquez.netlify.app/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jerminvasquez.netlify.app/en/about/"/>
+  </url>
+  <url><loc>https://jerminvasquez.netlify.app/en/contact/</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jerminvasquez.netlify.app/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jerminvasquez.netlify.app/en/contact/"/>
+  </url>
+  <url><loc>https://jerminvasquez.netlify.app/projects/syncro-cargo/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://jerminvasquez.netlify.app/projects/smart-parking-system/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://jerminvasquez.netlify.app/projects/bpj-bazar/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://jerminvasquez.netlify.app/projects/mediagenda/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://jerminvasquez.netlify.app/projects/la-hueca-del-sabor/</loc><lastmod>2026-12-21</lastmod><priority>0.7</priority></url>
+  <url><loc>https://jerminvasquez.netlify.app/privacidad/</loc><lastmod>2026-12-21</lastmod><priority>0.2</priority></url>
 </urlset>

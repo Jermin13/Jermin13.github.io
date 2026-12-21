@@ -1,0 +1,60 @@
+.page-experience { background: var(--dark); }
+.exp-hero { padding-top: clamp(40px, 6vw, 80px); }
+.exp-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; }
+.exp-stats li { border-top: 1px solid #34322d; padding-top: 16px; }
+.exp-stats strong { display: block; font-size: clamp(1.8rem, 3.2vw, 2.7rem); letter-spacing: -0.05em; color: #fff; }
+.exp-stats span { font-size: .84rem; color: #9b968c; }
+
+.exp-body { padding: 40px 0 clamp(80px, 10vw, 130px); }
+.exp-body__grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(30px, 6vw, 90px); }
+.exp-aside { position: sticky; top: 110px; align-self: start; }
+.exp-aside__art { aspect-ratio: 1; width: 100%; }
+.exp-aside__year { font-size: clamp(4rem, 9vw, 8rem); font-weight: 800; letter-spacing: -0.07em; line-height: 1; color: transparent; -webkit-text-stroke: 1px #4a4740; transition: color .6s; margin-top: -20px; }
+.exp-aside__year.is-flash { color: rgba(255,79,18,.18); }
+
+.exp-list { list-style: none; padding: 0; margin: 0; counter-reset: role; }
+.exp-role { position: relative; padding: 34px 34px 36px; margin-bottom: 22px; border: 1px solid #2c2a26; border-radius: 26px; background: linear-gradient(160deg, #1a1917, #131211); transition: border-color .5s, transform .6s var(--ease), box-shadow .6s; }
+.exp-role.is-active { border-color: rgba(255,79,18,.55); box-shadow: 0 30px 70px -40px rgba(255,79,18,.5); }
+.exp-role:hover { transform: translateY(-4px); }
+.exp-role__head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
+.exp-role__date { font-size: .8rem; font-weight: 700; color: var(--orange-2); letter-spacing: .03em; }
+.exp-role__org { color: #d8d2c7; font-weight: 600; margin: 8px 0 16px; }
+.exp-role__project { font-size: 1rem; letter-spacing: -0.02em; margin: 22px 0 10px; color: #fff; }
+.exp-role p { color: #aaa499; }
+.exp-role strong { color: #fff; }
+.bullets { display: grid; gap: 10px; color: #aaa499; }
+.bullets li { position: relative; padding-left: 20px; }
+.bullets li::before { content: ''; position: absolute; left: 0; top: .7em; width: 8px; height: 1px; background: var(--orange); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.chips li { font-size: .75rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; border: 1px solid #3a3833; color: #d8d2c7; }
+.badge { font-size: .7rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; }
+.badge--live { background: rgba(31,179,107,.14); color: #3fd68b; }
+.cta-band--onDark { background: linear-gradient(135deg, #1f1d1a, #151413); border: 1px solid #2c2a26; margin-top: 60px; }
+.next-link--dark { border-color: #2c2a26; color: #fff; }
+.next-link--dark .next-link__circle { border-color: #3a3833; }
+
+@media (max-width: 900px) {
+  .exp-body__grid { grid-template-columns: 1fr; }
+  .exp-aside { display: none; }
+  .exp-stats { grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+  .exp-role { padding: 26px 22px; }
+}
+
+.exp-stats .u { font-style: normal; color: var(--orange); font-size: .6em; margin-left: 2px; }
+
+
+/* Refinamiento: trayectoria como lista editorial, sin cajas */
+.exp-role { background: none; border: 0; border-top: 1px solid #2c2a26; border-radius: 0; padding: 40px 0 44px; margin: 0; box-shadow: none; }
+.exp-role:hover { transform: none; }
+.exp-role.is-active { box-shadow: none; border-color: var(--orange); }
+.exp-role.is-active .exp-role__date { color: var(--orange); }
+.exp-role__date { color: #8f8a80; transition: color .5s; }
+.chips { gap: 6px 0; }
+.chips li { border: 0; padding: 0; font-size: .82rem; color: #8f8a80; }
+.chips li + li::before { content: '·'; margin: 0 10px; color: #4a4740; }
+.exp-stats li, .exp-stats { border-color: #2c2a26; }
+.cta-band--onDark { background: none; border: 0; border-top: 1px solid #2c2a26; }
+
+.exp-stats strong span { font-size: inherit; color: inherit; }
+.exp-stats li > span { display: block; margin-top: 6px; line-height: 1.5; }
+

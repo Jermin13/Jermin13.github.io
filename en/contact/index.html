@@ -1,0 +1,106 @@
+<!doctype html>
+<!-- Generado por scripts/build-en.mjs a partir de /contact/index.html: no editar a mano -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | Jermin Vasquez, software development in Quito</title>
+  <meta name="description" content="Contact Jermin Vasquez for full stack development, databases, BI, computer vision or technical consulting projects. Based in Quito, Ecuador." />
+  <link rel="canonical" href="%VITE_SITE_URL%/en/contact/" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#121212" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://api.emailjs.com" crossorigin />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="Jermin Vasquez" />
+  <meta property="og:title" content="Let’s talk | Jermin Vasquez" />
+  <meta property="og:description" content="Tell me your idea and let’s work together to make it happen." />
+  <meta property="og:url" content="%VITE_SITE_URL%/en/contact/" />
+  <meta property="og:image" content="%VITE_SITE_URL%/og-image-en.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Home","item":"%VITE_SITE_URL%/en/"},
+      {"@type":"ListItem","position":2,"name":"Contact","item":"%VITE_SITE_URL%/en/contact/"}]},
+    {"@type":"ContactPage","url":"%VITE_SITE_URL%/en/contact/","mainEntity":{"@id":"%VITE_SITE_URL%/#jermin"}}
+  ]}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C00Q0HHHB9"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-C00Q0HHHB9');</script>
+  <script type="module" src="/src/js/pages/contact.js"></script>
+</head>
+<body class="page-contact is-dark-page">
+  <!-- @header -->
+  <main id="contenido" class="contact is-dark-area" data-header-dark>
+    <div class="contact__art" data-contact-art></div>
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <p class="eyebrow" data-reveal>Contact</p>
+        <h1 class="display"><span class="split-line"><span>Let’s talk<span class="dot">.</span></span></span></h1>
+        <p class="lead" data-reveal style="--d:.15s">Have a project in mind? I’m available for freelance projects and collaboration opportunities. Tell me your idea and let’s work together to make it happen.</p>
+        <ul class="contact__methods" data-reveal style="--d:.25s">
+          <li><span>Email</span><a href="mailto:jerminvasquez13@gmail.com">jerminvasquez13@gmail.com</a></li>
+          <li><span>Phone</span><a href="tel:+593997349143">+593 997 349 143</a></li>
+          <li><span>Location</span><p>Quito, Ecuador</p></li>
+        </ul>
+      </div>
+
+      <form class="cform" data-form novalidate data-reveal="right">
+        <div class="cform__success" data-success hidden>
+          <span class="cform__check" aria-hidden="true">✓</span>
+          <h2 class="h3">Message sent</h2>
+          <p>Thanks for writing. I’ll reply to your email soon.</p>
+          <a class="btn btn--light" href="/en/projects/">In the meantime, explore my projects <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="cform__fields" data-fields>
+          <div class="field">
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80" placeholder=" " />
+            <label for="name">Name</label>
+            <p class="field__error" data-error-for="name"></p>
+          </div>
+          <div class="field">
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder=" " />
+            <label for="email">Email</label>
+            <p class="field__error" data-error-for="email"></p>
+          </div>
+          <div class="field field--select">
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Choose a service</option>
+              <option value="Desarrollo Full Stack">Full Stack Development</option>
+              <option value="Bases de Datos">Databases</option>
+              <option value="Ciberseguridad">Cybersecurity</option>
+              <option value="IoT y Visión Artificial">IoT and Computer Vision</option>
+              <option value="Sistemas de Información y BI">Information Systems and BI</option>
+              <option value="Consultoría Técnica">Technical Consulting</option>
+              <option value="Otro">Other</option>
+            </select>
+            <label for="service" class="is-static">Service</label>
+            <p class="field__error" data-error-for="service"></p>
+          </div>
+          <div class="field">
+            <textarea id="message" name="message" rows="5" required minlength="10" maxlength="2000" placeholder=" "></textarea>
+            <label for="message">Tell me about your project</label>
+            <p class="field__error" data-error-for="message"></p>
+          </div>
+          <!-- Campo trampa contra bots: las personas no lo ven -->
+          <input class="hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <p class="cform__alert" data-alert role="alert" hidden></p>
+          <button class="btn btn--orange cform__submit" type="submit" data-submit>
+            <span data-submit-label>Send message</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 12 20 4l-6 16-3-7z"/></svg>
+          </button>
+        </div>
+      </form>
+    </div>
+    <div class="container">
+      <a class="next-link next-link--dark" href="/en/projects/">
+        <span><span class="next-link__label">Still deciding?</span><br /><span class="next-link__title">Explore projects</span></span>
+        <span class="next-link__circle" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </main>
+  <!-- @footer -->
+</body>
+</html>
